@@ -738,7 +738,7 @@ candidates_tool:
 
 ## 完整示例
 
-一个最小的完整主题文件：
+一个最小的完整主题文件（显然不是，看看就好）：
 
 ```yaml
 config_version: "3.0"
